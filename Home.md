@@ -1,5 +1,6 @@
 How to use it:
 
+Maven build it firstly then run as following
 eg:
 
 xius-MacBook-Pro:target xiu$ **java -cp  logexecute-1.0-SNAPSHOT.jar  net.interview.App**
